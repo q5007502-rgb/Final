@@ -1,0 +1,239 @@
+{
+ "out": "axo-collage.png",
+ "size": [
+  1500,
+  847
+ ],
+ "view": "axo",
+ "seed": 7,
+ "density": "medium",
+ "season": "summer",
+ "weather": "after-rain",
+ "blocks": 22,
+ "trees": 1,
+ "people_pasted": 4,
+ "cover_ratio_core": 0.084,
+ "max_cover": 0.25,
+ "block_list": [
+  {
+   "kind": "flat",
+   "rect": [
+    179,
+    724,
+    93,
+    120
+   ],
+   "opacity": 0.41
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    -3,
+    575,
+    186,
+    247
+   ],
+   "opacity": 0.36
+  },
+  {
+   "kind": "sky",
+   "rect": [
+    562,
+    49,
+    95,
+    137
+   ],
+   "opacity": 0.43
+  },
+  {
+   "kind": "water",
+   "rect": [
+    -35,
+    235,
+    152,
+    185
+   ],
+   "opacity": 0.59
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    754,
+    678,
+    94,
+    193
+   ],
+   "opacity": 0.54
+  },
+  {
+   "kind": "water",
+   "rect": [
+    1293,
+    148,
+    124,
+    177
+   ],
+   "opacity": 0.41
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1419,
+    159,
+    109,
+    208
+   ],
+   "opacity": 0.61
+  },
+  {
+   "kind": "water",
+   "rect": [
+    1243,
+    623,
+    240,
+    251
+   ],
+   "opacity": 0.68
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    1324,
+    730,
+    189,
+    200
+   ],
+   "opacity": 0.55
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1154,
+    692,
+    241,
+    301
+   ],
+   "opacity": 0.52
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1319,
+    -28,
+    105,
+    170
+   ],
+   "opacity": 0.56
+  },
+  {
+   "kind": "water",
+   "rect": [
+    8,
+    681,
+    168,
+    266
+   ],
+   "opacity": 0.37
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    255,
+    301,
+    58,
+    101
+   ],
+   "opacity": 0.7
+  },
+  {
+   "kind": "sky",
+   "rect": [
+    1007,
+    703,
+    133,
+    190
+   ],
+   "opacity": 0.34
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    633,
+    -39,
+    200,
+    270
+   ],
+   "opacity": 0.6
+  },
+  {
+   "kind": "water",
+   "rect": [
+    121,
+    771,
+    205,
+    220
+   ],
+   "opacity": 0.44
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    971,
+    659,
+    121,
+    151
+   ],
+   "opacity": 0.51
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    785,
+    769,
+    88,
+    155
+   ],
+   "opacity": 0.48
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    153,
+    141,
+    94,
+    148
+   ],
+   "opacity": 0.5
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    66,
+    319,
+    91,
+    116
+   ],
+   "opacity": 0.4
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    645,
+    643,
+    229,
+    404
+   ],
+   "opacity": 0.58
+  },
+  {
+   "kind": "sky",
+   "rect": [
+    218,
+    215,
+    170,
+    252
+   ],
+   "opacity": 0.39
+  }
+ ]
+}

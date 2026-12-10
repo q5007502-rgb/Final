@@ -1,0 +1,1 @@
+{"face_median": 195.0, "boundary_px": 4929, "median_diff": 53.4, "frac_separated": 0.756, "lum_building_edge": 166.9, "lum_background_edge": 229.2, "pass": true, "rule": "frac_separated(|\u8f6e\u5ed3\u5185\u5916\u4eae\u5ea6\u5dee|>=20) >= 0.65 and face_median <= 235.0"}

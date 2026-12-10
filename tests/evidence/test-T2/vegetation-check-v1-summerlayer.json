@@ -1,0 +1,1 @@
+{"season": "autumn", "image_chromatic_px": 231788, "image_green_frac": 0.4922, "veg_region_px": 166656, "veg_mean_hue_deg": 74.5, "veg_mean_sat": 0.143, "veg_green_frac": 0.816, "base_green_px": 46, "base_green_frac": 7e-05, "rule": "season=autumn: 植物区平均色相 5–62°，植物区绿色占比 ≤ 0.05，全图绿色占比 ≤ 0.05，底图绿色占比 ≤ 0.01", "pass": false}

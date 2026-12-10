@@ -1,0 +1,1 @@
+{"tiles": 108, "median_offset_px": 1.0, "p90_offset_px": 2.0, "max_offset_px": 8.06225774829855, "edge_recall_3px": 0.937, "outlier_tiles_check_by_eye": [[80, 400, 42, -37], [0, 480, -41, 50], [80, 480, 77, 36]], "tiles_over_4px": 1, "worst_tiles": [[0, 400, -7, 4], [960, 80, 0, -3], [240, 640, 0, 3], [320, 400, -2, 2], [0, 640, -2, -1]]}

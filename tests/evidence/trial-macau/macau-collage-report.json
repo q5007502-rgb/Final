@@ -1,0 +1,318 @@
+{
+ "out": "trial-macau/macau-collage.png",
+ "size": [
+  1500,
+  847
+ ],
+ "view": "perspective",
+ "seed": 7,
+ "density": "medium",
+ "season": "summer",
+ "weather": "after-rain",
+ "blocks": 22,
+ "trees": 1,
+ "tree_boxes": [
+  [
+   -236,
+   126,
+   432,
+   804
+  ]
+ ],
+ "veg_scheme": null,
+ "no_vegetation": false,
+ "env": {
+  "sky": {
+   "alpha_max": 0.32,
+   "color": [
+    190,
+    201,
+    204
+   ],
+   "geom": {
+    "xL": 105.00000000000001,
+    "xR": 1395.0,
+    "yT": 42.35
+   },
+   "px": 189921
+  },
+  "ground": {
+   "kind": "paving",
+   "tile_m": 1.2,
+   "quad": [
+    [
+     168.0,
+     772.0
+    ],
+    [
+     1487.0,
+     615.0
+    ],
+    [
+     1487.0,
+     725.0
+    ],
+    [
+     59.0,
+     948.0
+    ]
+   ],
+   "size_m": [
+    14.0,
+    6.0
+   ]
+  },
+  "wall": {
+   "kind": "stucco",
+   "amp": 0.068,
+   "face_px": 562909
+  },
+  "protect_rects": [
+   [
+    790,
+    410,
+    70,
+    90
+   ],
+   [
+    870,
+    400,
+    45,
+    90
+   ],
+   [
+    1030,
+    415,
+    70,
+    140
+   ]
+  ],
+  "darken_p99": 0.0892,
+  "darken_max": 0.1835
+ },
+ "people_pasted": 0,
+ "cover_ratio_core": 0.121,
+ "max_cover": 0.25,
+ "block_list": [
+  {
+   "kind": "foliage",
+   "rect": [
+    1334,
+    -14,
+    75,
+    78
+   ],
+   "opacity": 0.46
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    661,
+    -28,
+    144,
+    111
+   ],
+   "opacity": 0.44
+  },
+  {
+   "kind": "water",
+   "rect": [
+    573,
+    59,
+    73,
+    63
+   ],
+   "opacity": 0.55
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    161,
+    149,
+    78,
+    78
+   ],
+   "opacity": 0.61
+  },
+  {
+   "kind": "water",
+   "rect": [
+    1303,
+    157,
+    104,
+    89
+   ],
+   "opacity": 0.59
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1430,
+    169,
+    94,
+    126
+   ],
+   "opacity": 0.41
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1326,
+    163,
+    94,
+    152
+   ],
+   "opacity": 0.42
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    -28,
+    240,
+    137,
+    88
+   ],
+   "opacity": 0.46
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    226,
+    222,
+    154,
+    140
+   ],
+   "opacity": 0.33
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    257,
+    303,
+    54,
+    63
+   ],
+   "opacity": 0.48
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    68,
+    320,
+    86,
+    61
+   ],
+   "opacity": 0.34
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    -13,
+    380,
+    247,
+    183
+   ],
+   "opacity": 0.6
+  },
+  {
+   "kind": "water",
+   "rect": [
+    -18,
+    564,
+    215,
+    162
+   ],
+   "opacity": 0.44
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1221,
+    613,
+    284,
+    134
+   ],
+   "opacity": 0.51
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    959,
+    651,
+    145,
+    98
+   ],
+   "opacity": 0.48
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    168,
+    716,
+    115,
+    83
+   ],
+   "opacity": 0.5
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    991,
+    690,
+    165,
+    141
+   ],
+   "opacity": 0.36
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    743,
+    662,
+    116,
+    171
+   ],
+   "opacity": 0.61
+  },
+  {
+   "kind": "sky",
+   "rect": [
+    1301,
+    719,
+    236,
+    114
+   ],
+   "opacity": 0.39
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    415,
+    755,
+    118,
+    102
+   ],
+   "opacity": 0.58
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    -11,
+    660,
+    209,
+    211
+   ],
+   "opacity": 0.39
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    1124,
+    672,
+    301,
+    202
+   ],
+   "opacity": 0.3
+  }
+ ]
+}

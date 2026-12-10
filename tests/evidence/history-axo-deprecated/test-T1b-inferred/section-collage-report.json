@@ -1,0 +1,239 @@
+{
+ "out": "section-collage.png",
+ "size": [
+  1500,
+  847
+ ],
+ "view": "section",
+ "seed": 7,
+ "density": "medium",
+ "season": "summer",
+ "weather": "after-rain",
+ "blocks": 22,
+ "trees": 1,
+ "people_pasted": 4,
+ "cover_ratio_core": 0.053,
+ "max_cover": 0.25,
+ "block_list": [
+  {
+   "kind": "texture",
+   "rect": [
+    179,
+    214,
+    93,
+    67
+   ],
+   "opacity": 0.45
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    710,
+    -22,
+    102,
+    88
+   ],
+   "opacity": 0.36
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1176,
+    -16,
+    128,
+    128
+   ],
+   "opacity": 0.39
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    -8,
+    316,
+    185,
+    157
+   ],
+   "opacity": 0.62
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    847,
+    71,
+    73,
+    58
+   ],
+   "opacity": 0.59
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    126,
+    213,
+    58,
+    57
+   ],
+   "opacity": 0.55
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    778,
+    50,
+    258,
+    161
+   ],
+   "opacity": 0.58
+  },
+  {
+   "kind": "water",
+   "rect": [
+    -27,
+    252,
+    105,
+    104
+   ],
+   "opacity": 0.46
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    49,
+    206,
+    269,
+    180
+   ],
+   "opacity": 0.37
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1392,
+    165,
+    128,
+    126
+   ],
+   "opacity": 0.54
+  },
+  {
+   "kind": "water",
+   "rect": [
+    1276,
+    51,
+    95,
+    63
+   ],
+   "opacity": 0.52
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    1428,
+    315,
+    78,
+    82
+   ],
+   "opacity": 0.53
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1339,
+    41,
+    151,
+    64
+   ],
+   "opacity": 0.57
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    1374,
+    61,
+    168,
+    89
+   ],
+   "opacity": 0.67
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    528,
+    89,
+    65,
+    74
+   ],
+   "opacity": 0.58
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    590,
+    11,
+    99,
+    58
+   ],
+   "opacity": 0.6
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    -16,
+    148,
+    195,
+    87
+   ],
+   "opacity": 0.39
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    545,
+    -19,
+    147,
+    117
+   ],
+   "opacity": 0.58
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    849,
+    204,
+    122,
+    107
+   ],
+   "opacity": 0.5
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    1082,
+    0,
+    109,
+    80
+   ],
+   "opacity": 0.47
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    164,
+    147,
+    175,
+    79
+   ],
+   "opacity": 0.63
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    295,
+    197,
+    148,
+    68
+   ],
+   "opacity": 0.52
+  }
+ ]
+}

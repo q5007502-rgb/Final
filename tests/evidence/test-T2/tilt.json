@@ -1,0 +1,21 @@
+{
+ "reference": [
+  -2.06,
+  0.07,
+  1.35
+ ],
+ "test-T2/base-pasteback.png": {
+  "tilt_left_mid_right": [
+   -2.24,
+   -0.03,
+   1.55
+  ],
+  "value_checked": [
+   -0.18,
+   -0.1,
+   0.2
+  ],
+  "limit": 0.5,
+  "pass": true
+ }
+}

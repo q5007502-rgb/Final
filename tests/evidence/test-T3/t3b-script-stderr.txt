@@ -1,0 +1,16 @@
+usage: collage.py [-h] --base BASE [--white WHITE] [--mask MASK]
+                  [--assets ASSETS] --view {perspective,section,elevation}
+                  [--title TITLE] [--subtitle SUBTITLE] [--notes NOTES]
+                  [--seed SEED] [--density {light,medium,heavy}]
+                  [--season {summer,autumn,winter}]
+                  [--weather {clear,overcast,after-rain}] [--trees TREES]
+                  [--tree-slots TREE_SLOTS] [--people PEOPLE]
+                  [--ground-y GROUND_Y] [--max-cover MAX_COVER] [--no-env]
+                  [--sky | --no-sky] [--ground-texture | --no-ground-texture]
+                  [--wall-texture | --no-wall-texture]
+                  [--wall-kind {stucco,board,stone}]
+                  [--ground-quad GROUND_QUAD] [--ground-size GROUND_SIZE]
+                  [--ground-tile GROUND_TILE] [--protect PROTECT]
+                  [--env-base-out ENV_BASE_OUT] [--no-vegetation]
+                  [--font FONT] --out OUT
+collage.py: error: argument --view: invalid choice: 'axo' (choose from perspective, section, elevation)

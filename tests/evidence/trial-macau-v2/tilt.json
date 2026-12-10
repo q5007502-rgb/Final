@@ -1,0 +1,21 @@
+{
+ "reference": [
+  -2.06,
+  0.07,
+  1.35
+ ],
+ "trial-macau-v2/macau-v2-base.png": {
+  "tilt_left_mid_right": [
+   -1.99,
+   0.05,
+   1.45
+  ],
+  "value_checked": [
+   0.07,
+   -0.02,
+   0.1
+  ],
+  "limit": 0.5,
+  "pass": true
+ }
+}

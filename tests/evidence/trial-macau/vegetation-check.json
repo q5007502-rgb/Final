@@ -1,0 +1,1 @@
+{"season": "summer", "image_chromatic_px": 184538, "image_green_frac": 0.7455, "veg_region_px": 186267, "veg_mean_hue_deg": 78.7, "veg_mean_sat": 0.161, "veg_green_frac": 0.949, "base_green_px": 13967, "base_green_frac": 0.02884, "rule": "season=summer: 植物区平均色相 60–150°", "pass": true}

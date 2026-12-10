@@ -1,0 +1,250 @@
+{
+ "out": "elevation-collage-v-noenv.png",
+ "size": [
+  1500,
+  847
+ ],
+ "view": "elevation",
+ "seed": 7,
+ "density": "medium",
+ "season": "summer",
+ "weather": "after-rain",
+ "blocks": 22,
+ "trees": 1,
+ "tree_boxes": [
+  [
+   1304,
+   71,
+   341,
+   635
+  ]
+ ],
+ "veg_scheme": null,
+ "no_vegetation": false,
+ "env": null,
+ "people_pasted": 4,
+ "cover_ratio_core": 0.105,
+ "max_cover": 0.25,
+ "block_list": [
+  {
+   "kind": "foliage",
+   "rect": [
+    931,
+    -22,
+    102,
+    88
+   ],
+   "opacity": 0.51
+  },
+  {
+   "kind": "water",
+   "rect": [
+    1254,
+    -24,
+    128,
+    128
+   ],
+   "opacity": 0.31
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    24,
+    406,
+    94,
+    86
+   ],
+   "opacity": 0.55
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    15,
+    382,
+    170,
+    162
+   ],
+   "opacity": 0.34
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    1006,
+    667,
+    175,
+    193
+   ],
+   "opacity": 0.63
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    180,
+    746,
+    95,
+    83
+   ],
+   "opacity": 0.46
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    660,
+    767,
+    102,
+    81
+   ],
+   "opacity": 0.47
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1150,
+    725,
+    164,
+    77
+   ],
+   "opacity": 0.33
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    -38,
+    204,
+    152,
+    98
+   ],
+   "opacity": 0.47
+  },
+  {
+   "kind": "stone",
+   "rect": [
+    683,
+    705,
+    122,
+    89
+   ],
+   "opacity": 0.4
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    653,
+    -14,
+    186,
+    122
+   ],
+   "opacity": 0.38
+  },
+  {
+   "kind": "sky",
+   "rect": [
+    1347,
+    742,
+    161,
+    134
+   ],
+   "opacity": 0.31
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    20,
+    354,
+    104,
+    56
+   ],
+   "opacity": 0.67
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    854,
+    731,
+    97,
+    109
+   ],
+   "opacity": 0.66
+  },
+  {
+   "kind": "texture",
+   "rect": [
+    1303,
+    18,
+    263,
+    195
+   ],
+   "opacity": 0.59
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    1010,
+    -61,
+    229,
+    243
+   ],
+   "opacity": 0.65
+  },
+  {
+   "kind": "water",
+   "rect": [
+    592,
+    100,
+    183,
+    148
+   ],
+   "opacity": 0.41
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    51,
+    677,
+    139,
+    130
+   ],
+   "opacity": 0.41
+  },
+  {
+   "kind": "water",
+   "rect": [
+    1351,
+    129,
+    108,
+    175
+   ],
+   "opacity": 0.3
+  },
+  {
+   "kind": "water",
+   "rect": [
+    -73,
+    303,
+    289,
+    150
+   ],
+   "opacity": 0.34
+  },
+  {
+   "kind": "foliage",
+   "rect": [
+    769,
+    38,
+    184,
+    127
+   ],
+   "opacity": 0.39
+  },
+  {
+   "kind": "flat",
+   "rect": [
+    523,
+    40,
+    142,
+    221
+   ],
+   "opacity": 0.64
+  }
+ ]
+}
