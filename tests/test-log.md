@@ -1,6 +1,6 @@
 # Skill Test Log
 Skill name: landscape-collage
-Repository / Commit: https://github.com/q5007502-rgb/Final ，内容提交 1569f91（上传 landscape-collage skill、examples、tests 全部文件）；本行的 Commit 在随后一次只改记录文字的提交中补写
+Repository / Commit: https://github.com/q5007502-rgb/Final ，内容提交 1569f91（上传 landscape-collage skill、examples、tests 全部文件）。提交给老师的最终 Commit 以仓库 main 分支最新一次提交为准
 Runtime: Grok Bot 盒子（Linux），Python 3 + Pillow 13 + numpy + scipy；图像工具 GenerateImage
 
 ## T1 Normal run（透视）
