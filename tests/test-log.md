@@ -1,6 +1,6 @@
 # Skill Test Log
 Skill name: landscape-collage
-Repository / Commit: 未上传（本地目录 /workspace/collage-skill/landscape-collage，待提交到 GitHub 后补 Commit）
+Repository / Commit: https://github.com/q5007502-rgb/Final ，内容提交 1569f91（上传 landscape-collage skill、examples、tests 全部文件）；本行的 Commit 在随后一次只改记录文字的提交中补写
 Runtime: Grok Bot 盒子（Linux），Python 3 + Pillow 13 + numpy + scipy；图像工具 GenerateImage
 
 ## T1 Normal run（透视）
@@ -290,7 +290,7 @@ Changed SKILL.md section:
 - 第 6 节：流程改为固定两步，加入 register 和 pasteback。
 - 第 7 节：人物规则。
 - collage.py：改为直接贴入透明层再 alpha 合成；小字加白色底衬，并沿离中心方向外移避开建筑。
-New commit: 未提交
+New commit: 1569f91（上传到 GitHub）
 Retest result: T1 见上
 - 2026-12-10 晚：图种由透视/剖面/轴测改为透视/剖面/立面；新增立面规则、剖面「必须真正剖开」规则；collage.py 去掉 axo，新增 elevation 和 --ground-y；剖面、立面不放石头。
 - 2026-12-10 晚（T2 暴露的问题）：
@@ -327,4 +327,4 @@ Unresolved limitations:
     - README 加「课程五条可执行改写（写在哪里）」对照表，输入说明加材料、风格参考。
   - 改前备份：../backup-before-rules-t24/
   - Retest：未重新出图。脚本未改（md5 见 scripts/ 校验），所以已有成图不受影响。新增规则尚未用实际出图验证。
-  - New commit: 未提交
+  - New commit: 1569f91（上传到 GitHub）
